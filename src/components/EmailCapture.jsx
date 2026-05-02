@@ -13,7 +13,7 @@ export default function EmailCapture({ searchTerm = '' }) {
     setErrorMsg('');
 
     try {
-      const resp = await fetch('/api/subscribe', {
+      const resp = await fetch('/.netlify/functions/subscribe', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
